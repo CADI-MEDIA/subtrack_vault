@@ -3,6 +3,9 @@
 **A free, open-source, offline tracker for subscriptions, bills and recurring costs.**
 Made by Cadi Media in Ghana. It has no account, no server and no tracking. Your data stays on your device.
 
+**Live Web App:** [cadi-media.github.io/subtrack_vault](https://cadi-media.github.io/subtrack_vault/)  
+**Android APK Releases:** [github.com/CADI-MEDIA/subtrack_vault/releases](https://github.com/CADI-MEDIA/subtrack_vault/releases)
+
 CadiVault is a single `index.html` file. You can open it in any browser, or package it as an Android app with [Capacitor](https://capacitorjs.com).
 
 ## Features
@@ -35,7 +38,7 @@ You need Node.js 22 or newer and the Android SDK.
 npm init -y
 npm install @capacitor/core @capacitor/cli @capacitor/android
 npm install @capacitor/app @capacitor/filesystem @capacitor/share @capacitor/local-notifications
-npx cap init "CadiVault" "com.yourname.cadivault" --web-dir www
+npx cap init "CadiVault" "com.kenwolf.subtrackvault" --web-dir www
 mkdir -p www && cp index.html www/
 npx cap add android
 npx cap sync android
